@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio — Tu Nombre</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1 id="owner-name">Tu Nombre</h1>
+        <p id="owner-degree">Carrera en curso — Universidad</p>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#about" data-route>Historia</a></li>
+          <li><a href="#achievements" data-route>Logros</a></li>
+          <li><a href="#certificates" data-route>Certificados</a></li>
+          <li><a href="#tools" data-route>Herramientas</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <main id="app" class="container">
+    <section id="about" class="page active" tabindex="0">
+      <h2>Historia</h2>
+      <p>Breve presentación sobre ti: cómo empezaste, intereses y objetivos profesionales.</p>
+    </section>
+    <section id="achievements" class="page" tabindex="0">
+      <h2>Logros</h2>
+      <ul>
+        <li>Premio o mención destacada</li>
+        <li>Proyecto relevante (enlace o descripción)</li>
+        <li>Participación en evento académico/profesional</li>
+      </ul>
+    </section>
+    <section id="certificates" class="page" tabindex="0">
+      <h2>Certificados</h2>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h3>Certificado 1</h3>
+          <p>Descripción breve del certificado, institución y fecha.</p>
+        </article>
+        <article class="cert-card">
+          <h3>Certificado 2</h3>
+          <p>Descripción breve del certificado, institución y fecha.</p>
+        </article>
+      </div>
+    </section>
+    <section id="tools" class="page" tabindex="0">
+      <h2>Herramientas</h2>
+      <ul class="tools-list">
+        <li>Figma</li>
+        <li>HTML / CSS / JavaScript</li>
+        <li>Git / GitHub</li>
+        <li>Visual Studio Code</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Tu Nombre — Portfolio Single Page</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
